@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lashkari Opticals | See Your Style</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">COMPLIMENTARY STYLE CONSULTATION • DEMO STORE</div>
+
+  <header>
+    <a class="logo" href="#">
+      LASHKARI OPTICALS
+      <small>SEE YOUR STYLE</small>
+    </a>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#collections">COLLECTIONS</a>
+      <a href="#shop">SHOP</a>
+      <a href="#about">OUR STORY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" onclick="openCart()">CART (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">EYEWEAR • EVERYDAY ELEGANCE</span>
+        <h1>See the world<br>in your style.</h1>
+        <p>Discover eyewear that brings comfort, confidence and character to every look. Find your next favourite frame at Lashkari Opticals.</p>
+        <a class="btn" href="#shop">Shop the collection</a>
+      </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="section" id="collections">
+      <div class="section-head">
+        <span>FIND YOUR FRAME</span>
+        <h2>Explore Our Collections</h2>
+        <p>Thoughtfully selected styles for every day and every occasion.</p>
+      </div>
+      <div class="categories">
+        <a class="category" href="#shop" onclick="setFilter('Sunglasses')">
+          <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80" alt="Sunglasses">
+          <label>Sunglasses →</label>
+        </a>
+        <a class="category" href="#shop" onclick="setFilter('Eyeglasses')">
+          <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=80" alt="Eyeglasses">
+          <label>Eyeglasses →</label>
+        </a>
+        <a class="category" href="#shop" onclick="setFilter('Premium')">
+          <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=900&q=80" alt="Premium Frames">
+          <label>Premium Frames →</label>
+        </a>
+      </div>
+    </section>
+
+    <!-- Shop Bestsellers Section -->
+    <section class="section" id="shop" style="background:#fbfaf7">
+      <div class="section-head">
+        <span>THE LATEST EDIT</span>
+        <h2>Shop Bestsellers</h2>
+        <p>Choose a frame, view the details and add it to your bag.</p>
+      </div>
+      <div class="shopbar">
+        <div class="filters">
+          <button class="filter active" onclick="setFilter('All', this)">All</button>
+          <button class="filter" onclick="setFilter('Sunglasses', this)">Sunglasses</button>
+          <button class="filter" onclick="setFilter('Eyeglasses', this)">Eyeglasses</button>
+          <button class="filter" onclick="setFilter('Premium', this)">Premium</button>
+        </div>
+        <small style="color:#68727d">Sample products • Demo prices</small>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1000&q=80" alt="About Lashkari Opticals">
+      <div>
+        <span class="eyebrow">THE LASHKARI DIFFERENCE</span>
+        <h2>Confidence starts with the right frame.</h2>
+        <p>At Lashkari Opticals, we believe eyewear should feel as good as it looks. Explore a curated selection of frames and sunglasses designed to complement your individual style.</p>
+        <a class="btn" href="#shop">Discover eyewear</a>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section">
+      <div class="section-head">
+        <span>SHOP WITH CONFIDENCE</span>
+        <h2>A Better Eyewear Experience</h2>
+      </div>
+      <div class="benefits">
+        <div class="benefit">
+          ✧<b>Curated Styles</b>
+          <p>Explore frames for different looks and occasions.</p>
+        </div>
+        <div class="benefit">
+          ◇<b>Personal Assistance</b>
+          <p>Get help choosing a style that suits you.</p>
+        </div>
+        <div class="benefit">
+          ↗<b>Easy Ordering</b>
+          <p>A simple shopping journey from selection to checkout.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="newsletter">
+      <span class="eyebrow">A CLEARER POINT OF VIEW</span>
+      <h2>Find the frame that feels like you.</h2>
+      <p>Explore the Lashkari Opticals collection.</p>
+      <a class="btn" href="#shop">Shop now</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div>
+      <div class="logo">LASHKARI OPTICALS<small>SEE YOUR STYLE</small></div>
+      <p>Eyewear for your everyday expression.</p>
+      <p>Store address and contact details to be added by the business.</p>
+    </div>
+    <div>
+      <h4>QUICK LINKS</h4>
+      <a href="#shop">Shop all</a><br>
+      <a href="#collections">Collections</a><br>
+      <a href="#about">About us</a>
+    </div>
+    <div>
+      <h4>HELP & INFORMATION</h4>
+      <span>Shipping policy</span><br>
+      <span>Returns & exchanges</span><br>
+      <span>Privacy policy</span><br>
+      <span>Contact details</span>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Out Drawer -->
+  <div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+    <div class="drawer">
+      <div class="drawer-top">
+        <h2>Your Shopping Bag</h2>
+        <button class="close" onclick="closeCart()">×</button>
+      </div>
+      <div id="cartItems"></div>
+      <div class="total">
+        <span>Subtotal</span>
+        <span id="subtotal">₹0</span>
+      </div>
+      <p class="notice">Shipping and taxes can be calculated at checkout. This is a demonstration store; no real payment will be collected.</p>
+      <button class="checkout" onclick="checkout()">PROCEED TO CHECKOUT</button>
+    </div>
+  </div>
+
+  <!-- Product Details & Checkout Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-card" id="modalContent"></div>
+  </div>
+
+  <script src="script.js"></script>
